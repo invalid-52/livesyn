@@ -1,4 +1,5 @@
 // @vitest-environment node
+import endpoint from '../../api/ai'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import {
   buildPrompts,
@@ -255,4 +256,11 @@ describe('AI provider and streaming protocol', () => {
       })
     ).rejects.toThrow('Incomplete')
   })
+})
+
+it('routes requests through the deployed Web Standard entry point', async () => {
+  const response = await endpoint.fetch(new Request(url, { method: 'PUT' }))
+  expect(response.status).toBe(405)
+  expect(response.headers.get('allow')).toBe('GET, POST')
+  expect(response.headers.get('cache-control')).toBe('no-store')
 })

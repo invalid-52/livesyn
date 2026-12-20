@@ -1,4 +1,4 @@
-import { errorResponse, handleAiHttpRequest } from './aiHandler.ts'
+import { errorResponse, handleAiHttpRequest } from './aiHandler.js'
 
 const MAX_BODY_BYTES = 128_000
 

@@ -1,5 +1,5 @@
-import { MAX_OUTPUT_CHARS, readAiStream } from '../features/ai/aiStream.ts'
-import type { AiActionType } from '../shared/types'
+import { MAX_OUTPUT_CHARS, readAiStream } from '../features/ai/aiStream.js'
+import type { AiActionType } from '../shared/types.js'
 
 export interface AiRequestPayload {
   action: AiActionType
