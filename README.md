@@ -5,12 +5,13 @@
   <p>A local-first Markdown studio for drafting, reviewing AI suggestions and publishing documents.</p>
 
 [![Version](https://img.shields.io/badge/version-1.0.0-A63B23)](CHANGELOG.md)
+[![Live on Vercel](https://img.shields.io/badge/Vercel-live-252820?logo=vercel)](https://livesyn.vercel.app/)
 [![Quality](https://github.com/invalid-52/livesyn/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/invalid-52/livesyn/actions/workflows/quality.yml)
 [![React](https://img.shields.io/badge/React-19-344A39)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-395679)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-65568D)](https://vite.dev/)
 
-[Documentation](#getting-started) · [Report a bug](https://github.com/invalid-52/livesyn/issues/new?title=Bug%20report) · [Request a feature](https://github.com/invalid-52/livesyn/issues/new?title=Feature%20request)
+[Live demo](https://livesyn.vercel.app/) · [Documentation](#getting-started) · [Report a bug](https://github.com/invalid-52/livesyn/issues/new?title=Bug%20report) · [Request a feature](https://github.com/invalid-52/livesyn/issues/new?title=Feature%20request)
 
 </div>
 
@@ -19,6 +20,8 @@
 ## Overview
 
 Write Markdown on the left and see a typeset document on the right. Change the typography without editing the source, keep snapshots as you work and export a finished draft straight from the browser. The editor, preview, transforms and exports work without an AI key.
+
+[Open the studio](https://livesyn.vercel.app/studio) to try the sample. Use **New document** for a blank page. Work stays in the browser profile where you created it.
 
 [Features](#inside-the-studio) · [Formats](#import-and-export) · [Architecture](#architecture) · [Deployment](#deploy-on-vercel) · [Privacy](#security-and-privacy)
 
@@ -227,5 +230,5 @@ See [Contributing](CONTRIBUTING.md), the [changelog](CHANGELOG.md) and [private 
   <strong>LiveSyn</strong><br/>
   <em>Words, beautifully in sync.</em><br/>
   Crafted by <strong>RHLIVERSE</strong><br/>
-  <a href="https://github.com/invalid-52/livesyn">GitHub</a>
+  <a href="https://github.com/invalid-52/livesyn">GitHub</a> · <a href="https://livesyn.vercel.app/">Live demo</a>
 </div>
