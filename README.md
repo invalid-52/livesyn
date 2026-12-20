@@ -1,21 +1,12 @@
 <div align="center">
-  <img src="public/assets/livesyn-symbol.svg" width="64" alt="LiveSyn symbol" />
   <h1>LiveSyn</h1>
   <p><strong>Words, beautifully in sync.</strong></p>
   <p>A local-first Markdown studio for drafting, reviewing AI suggestions and publishing documents.</p>
+  <p><strong>v1.0.0</strong> · React · TypeScript · Vite · Groq · Vercel</p>
 
-[![Version](https://img.shields.io/badge/version-1.0.0-A63B23)](CHANGELOG.md)
-[![Live on Vercel](https://img.shields.io/badge/Vercel-live-252820?logo=vercel)](https://livesyn.vercel.app/)
-[![Quality](https://github.com/invalid-52/livesyn/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/invalid-52/livesyn/actions/workflows/quality.yml)
-[![React](https://img.shields.io/badge/React-19-344A39)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-395679)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-8-65568D)](https://vite.dev/)
-
-[Live demo](https://livesyn.vercel.app/) · [Documentation](#getting-started) · [Report a bug](https://github.com/invalid-52/livesyn/issues/new?title=Bug%20report) · [Request a feature](https://github.com/invalid-52/livesyn/issues/new?title=Feature%20request)
+[Live demo](https://livesyn.vercel.app/) · [Documentation](#getting-started) · [Build status](https://github.com/invalid-52/livesyn/actions/workflows/quality.yml) · [Report a bug](https://github.com/invalid-52/livesyn/issues/new?title=Bug%20report) · [Request a feature](https://github.com/invalid-52/livesyn/issues/new?title=Feature%20request)
 
 </div>
-
-![LiveSyn landing page with the original folded-paper artwork](docs/screenshots/landing.webp)
 
 ## Overview
 
@@ -23,41 +14,7 @@ Write Markdown on the left and see a typeset document on the right. Change the t
 
 [Open the studio](https://livesyn.vercel.app/studio) to try the sample. Use **New document** for a blank page. Work stays in the browser profile where you created it.
 
-[Features](#inside-the-studio) · [Formats](#import-and-export) · [Architecture](#architecture) · [Deployment](#deploy-on-vercel) · [Privacy](#security-and-privacy)
-
-## Application preview
-
-![LiveSyn split workspace showing the editor, library and synchronized preview](docs/screenshots/workspace.webp)
-
-<details>
-<summary><strong>Preview, StyleForge and dark mode</strong></summary>
-
-| Diagrams and charts                                | Document typography                             |
-| -------------------------------------------------- | ----------------------------------------------- |
-| ![Document preview](docs/screenshots/preview.webp) | ![StyleForge](docs/screenshots/styleforge.webp) |
-
-![Dark workspace with an independently styled document](docs/screenshots/dark.webp)
-
-</details>
-
-<details>
-<summary><strong>AI review and export options</strong></summary>
-
-![Reviewing a grammar suggestion for a sample field journal](docs/screenshots/ai-review.webp)
-
-![Document export dialog](docs/screenshots/export.webp)
-
-</details>
-
-<details>
-<summary><strong>Mobile editor and preview</strong></summary>
-
-<p align="center">
-  <img width="300" src="docs/screenshots/mobile.webp" alt="Editing in a 390 pixel viewport" />
-  <img width="300" src="docs/screenshots/mobile-preview.webp" alt="Preview tab on a phone" />
-</p>
-
-</details>
+[Features](#inside-the-studio) · [Formats](#import-and-export) · [Screenshots](docs/screenshots) · [Architecture](#architecture) · [Deployment](#deploy-on-vercel) · [Privacy](#security-and-privacy)
 
 ## Inside the studio
 
