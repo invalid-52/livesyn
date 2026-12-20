@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="public/assets/livesyn-symbol.svg" width="64" height="64" alt="LiveSyn" />
   <h1>LiveSyn</h1>
   <p><strong>Words, beautifully in sync.</strong></p>
   <p>A local-first Markdown studio for drafting, reviewing AI suggestions and publishing documents.</p>
